@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TRIPLE E LODGE</title>
+<style>
+body{margin:0;font-family:Arial;background:#f5f5f5;}
+header{background:url('https://images.unsplash.com/photo-1566073771259-6a8506099945');background-size:cover;height:90vh;color:white;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;}
+header h1{font-size:60px;margin:0;}
+header p{font-size:20px;}
+.btn{background:#ff7a00;padding:15px 30px;color:white;text-decoration:none;font-size:18px;border-radius:5px;}
+nav{background:#111;padding:15px;text-align:center;}
+nav a{color:white;margin:15px;text-decoration:none;font-size:18px;}
+section{padding:60px 20px;text-align:center;}
+.rooms{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
+.room{background:white;width:250px;border-radius:10px;overflow:hidden;box-shadow:0 5px 15px rgba(0,0,0,0.2);}
+.room img{width:100%;}
+.gallery{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;}
+.gallery img{width:300px;border-radius:10px;}
+footer{background:#111;color:white;padding:30px;text-align:center;}
+</style>
+</head>
+<body>
+<header>
+<h1>TRIPLE E LODGE</h1>
+<p>Kibaha • Dar es Salaam • Tanzania</p>
+<a class="btn" href="https://wa.me/255700000000">Book Now</a>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Rooms</a>
+<a href="#">Gallery</a>
+<a href="#">Contact</a>
+</nav>
+
+<section>
+<h2>About TRIPLE E LODGE</h2>
+<p>Karibu TRIPLE E LODGE iliyopo Kibaha Dar es Salaam. Tunatoa huduma bora za malazi, vyumba safi, mazingira tulivu na usalama wa uhakika.</p>
+</section>
+
+<section>
+<h2>Our Rooms</h2>
+<div class="rooms">
+<div class="room">
+<img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32">
+<h3>Single Room</h3>
+<p>Perfect for one guest</p>
+</div>
+<div class="room">
+<img src="https://images.unsplash.com/photo-1590490360182-c33d57733427">
+<h3>Double Room</h3>
+<p>Perfect for couples</p>
+</div>
+<div class="room">
+<img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b">
+<h3>VIP Room</h3>
+<p>Luxury experience</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2">
+<img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa">
+<img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a">
+</div>
+</section>
+
+<section>
+<h2>Contact Us</h2>
+<p>Kibaha, Dar es Salaam</p>
+<p>Phone: +255  795 756 464</p>
+<p>Email: tripleelodge@gmail.com</p>
+<a class="btn" href="https://wa.me/255700000000">WhatsApp Booking</a>
+</section>
+
+<footer>
+<p>© 2026 TRIPLE E LODGE | All Rights Reserved</p>
+</footer>
+</body>
+</html>
